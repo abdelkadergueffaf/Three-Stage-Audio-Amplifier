@@ -76,7 +76,7 @@ Output voltage, output power, clipping behaviour and distortion have not been me
 
 ## Demo
 
-<!-- Drag your video here -->
+[Watch the demo video](demo.mp4)
 
 ## Components and Equipment
 
